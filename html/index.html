@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>デジタルデータ基礎 - サンプルHTML</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="carousel.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+  </head>
+
+  <body>
+    <header id="header">
+      <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark"><!-- ナビゲーション始まり -->
+        <span class="navbar-brand">デジタルデータ基礎</span>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#small">小見出し</a></li>
+            <li class="nav-item"><a class="nav-link" href="#large1">大見出し1</a></li>
+            <li class="nav-item"><a class="nav-link" href="#large2">大見出し2</a></li>
+          </ul>
+          <form class="form-inline mt-2 mt-md-0"><!-- 検索窓 -->
+            <input class="form-control mr-sm-2" type="text" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+          </form>
+        </div>
+      </nav><!-- ナビゲーション終わり -->
+    </header>
+
+    <main role="main">
+      <div id="myCarousel" class="carousel slide mb-5" data-ride="carousel"><!-- カルーセル始まり -->
+        <ol class="carousel-indicators">
+          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#myCarousel" data-slide-to="1"></li>
+          <li data-target="#myCarousel" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active"><!-- カルーセル要素1始まり -->
+            <img src="モブサイコ①.jpeg" width="100%" height="100%">
+            <div class="container">
+              <section class="carousel-caption text-left">
+                <h1>モブサイコ100の魅力とは</h1>
+                <p>私が一つだけアニメ作品を勧めるとするならば、必ず選択肢の中にこのモブサイコ100を選ぶだろう。ストーリーの面白さや戦闘シーンの作画の良さ、キャラクターの魅力、どれをとってもモブサイコ100は素晴らしいものである。ここではそんな魅力を少しでも知っていただきたい。</p>
+                <p><a class="btn btn-lg btn-success" href="#" role="button">View details &raquo;</a></p>
+              </section>
+            </div>
+          </div><!-- カルーセル要素1終わり -->
+          <div class="carousel-item"><!-- カルーセル要素2始まり -->
+            <img src="モブサイコ②.jpeg" width="100%" height="100%">
+            <div class="container">
+              <section class="carousel-caption">
+                <h1>あのワンパンマンの作者であるONE先生の作品</h1>
+                <p>ワンパンマンといえば、海外でも有名な作品で知っている人も多いだろう。モブサイコ100はそんな作品を生み出したONE先生の作品である。ONE先生の作品の魅力は共通してストーリーの良さと戦闘シーンの良さが挙げられる。このモブサイコ100もそんな魅力を受け継いでいる作品の一つだ。</p>
+                <p><a class="btn btn-lg btn-success" href="#" role="button">View details &raquo;</a></p>
+              </section>
+            </div>
+          </div><!-- カルーセル要素2終わり -->
+          <div class="carousel-item"><!-- カルーセル要素3始まり -->
+            <img src="モブサイコ③.jpeg" width="100%" height="100%">
+            <div class="container">
+              <section class="carousel-caption text-right">
+                <h1>今年の秋にアニメの3期が放送決定</h1>
+                <p>そしてなんと、今年の秋にはアニメの3期が放送される。Twitterで公開された放送決定のPVは、5月12日に公開されてから現在（6月25日）までに約340万再生されるほどだ。海外からの人気も凄まじく、今年秋に放送されるアニメの中でも注目の作品となっている。
+                </p>
+                <p><a class="btn btn-lg btn-success" href="#" role="button">View details &raquo;</a></p>
+              </section>
+            </div>
+          </div><!-- カルーセル要素3終わり -->
+        </div>
+        <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span><!-- カルーセルの左矢印 -->
+        </a>
+        <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span><!-- カルーセルの右矢印 -->
+        </a>
+      </div><!-- カルーセル終わり -->
+
+      <article class="container marketing">
+        <div id="small" class="row"><!-- 3つのカラム始まり -->
+          <section class="col-lg-4 text-center">
+            <img src="reigen.png" width="140" height="140" class="rounded-circle mb-2">
+            <h2>霊幻新隆</h2>
+            <p>「霊とか相談所」という相談所を営んでいる自称・霊能力者。しかし本人には全く霊能力がなく、相談所にやってきた依頼人に対して得意の話術で言いくるめてしまうことがほとんどである。どうしても自身で対処できない事態に直面したときは、助手のモブ（影山茂夫）を呼び出し解決を任せてしまう。ただその一方でモブを誰よりも近くで見守り、彼のことを精神的に支える一面もある。</p>
+            <p><a class="btn btn-outline-success bg-dark" href="#" role="button">View details &raquo;</a></p>
+          </section>
+          <section class="col-lg-4 text-center">
+            <img src="mob.png" width="140" height="140" class="rounded-circle mb-2">
+            <h2>影山茂夫</h2>
+            <p>強力な超能力を持つ中学２年生で、通称「モブ」。この物語の主人公である。しかし場の空気を読むのが苦手で、口ベタ。運動も勉強も特には秀でた才能がない。超能力の危険性に悩んでいたとき、アドバイスをくれた霊幻のことを尊敬しており、彼のことを「師匠」と呼ぶ。彼は日頃から感情を表に出すことがあまりない。その結果、様々な感情が一定のパーセンテージを超えると…</p>
+            <p><a class="btn btn-outline-success bg-dark" href="#" role="button">View details &raquo;</a></p>
+          </section>
+          <section class="col-lg-4 text-center">
+            <img src="ekubo.png" width="140" height="140" class="rounded-circle mb-2">
+            <h2>エクボ</h2>
+            <p>万物の頂点に立つという、壮大な野望を抱いた上級悪霊。憑依した人間の身体を乗っ取り、自在に操ることができる。ある事件をきっかけにモブと遭遇してから、彼のことを「神になる男」として見初め、以降、行動をともにするように。今ではモブの良き理解者の一人である。虎視眈々とモブの持つ強力なパワーを狙いながらも、いざというときにはモブに手を貸すことも。今イチ悪になりきれない、意外といいヤツ。 </p>
+            <p><a class="btn btn-outline-success bg-dark" href="#" role="button">View details &raquo;</a></p>
+          </section>
+        </div><!-- 3つのカラム終わり -->
+
+        <hr class="featurette-divider"><!-- 水平線 -->
+
+        <section id="large1" class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading">戦闘シーンの作画がとにかくすごい</h2>
+            <p class="lead">モブサイコ100のアニメで一番といって良いほどの見どころは戦闘シーンの作画である。超能力系の作品であるため自由自在な、浮遊感のある激しい戦闘シーンなどが多く含まれており、作画も素晴らしいものとなっている。YouTubeなどにも戦闘シーンの切り抜きなどが上がっているが、その再生回数は600万再生を超えるほどのものである。（※画像のものは霊幻が時折繰り出す必殺技であり、見どころの一つである。なおほとんどがネタ枠。作中ではより繊細で細かい、迫力のある戦闘シーンが見ることができる）</p>
+          </div>
+          <img src="必殺技.jpeg"width="500" height="500" class="bd-placeholder-img-lg featurette-image img-fluid mx-auto col-md-5" >
+        </section>
+
+        <hr class="featurette-divider"><!-- 水平線 -->
+
+        <section id="large2" class="row featurette">
+          <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading">心にくるキャラクターたちの人間関係</h2>
+            <p class="lead">もう一つモブサイコ100の魅力を語る上で紹介すべきものは、モブを中心に描かれていくキャラクター達の人間関係だろう。この作品を見ていけば、人間関係の重要さと大切さがひしひしと伝わってくることだろう。個人的にはアニメ2期の6話で描かれるモブと霊幻の関係に是非とも感動してほしい。</p>
+          </div>
+          <img src="モブとの友情.jpeg" width="500" height="500" class="bd-placeholder-img-lg featurette-image img-fluid mx-auto col-md-5 order-md-1" >
+        </section>
+
+        <hr class="featurette-divider mb-5"><!-- 水平線 -->
+      </article>
+    </main>
+
+    <footer class="container">
+      <p class="float-right"><a class="btn btn-outline-success" href="#header" role="button">Back To Top</a></p>
+      <p>&copy; 2017-<script type="text/javascript">document.write(new Date().getFullYear())</script> Company, Inc.</p>
+    </footer>
+  </body>
+</html>
